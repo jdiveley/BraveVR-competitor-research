@@ -1,0 +1,12 @@
+requests
+beautifulsoup4
+lxml
+feedparser
+duckduckgo-search
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+reportlab
+Pillow
+python-dotenv
