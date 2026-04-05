@@ -60,9 +60,18 @@ This loop is how the framework improves over time.
 .tmp/           # Temporary files (scraped data, intermediate exports). Regenerated as needed.
 tools/          # Python scripts for deterministic execution
 workflows/      # Markdown SOPs defining what to do and how
+.agents/skills/ # Installed skills (e.g. pdf)
 .env            # API keys and environment variables (NEVER store secrets anywhere else)
 credentials.json, token.json  # Google OAuth (gitignored)
 ```
+
+## Installed Skills
+
+**PDF** (`/pdf`) — installed from `anthropics/skills`. Provides PDF form filling, field extraction, bounding box inspection, and image conversion. Scripts live in `.agents/skills/pdf/scripts/`. Invoke with `/pdf` in Claude Code.
+
+## Repository
+
+This project is versioned at: https://github.com/jdiveley/BraveVR-competitor-research
 
 **Core principle:** Local files are just for processing. Anything I need to see or use lives in cloud services. Everything in `.tmp/` is disposable.
 
