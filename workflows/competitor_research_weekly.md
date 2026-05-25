@@ -12,7 +12,7 @@ A fast, lightweight Monday morning check-in on what competitors are doing. No PD
 
 ## Outputs
 - `.tmp/weekly_digest.json` — structured digest data
-- HTML email to jdiveley@diveley.net
+- HTML email to jdiveley@diveley.net, tami@brave-vr.com
 
 ---
 

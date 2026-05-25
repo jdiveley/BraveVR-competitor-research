@@ -34,7 +34,7 @@ SCOPES = [
     'https://www.googleapis.com/auth/drive.file',
 ]
 
-RECIPIENT = os.getenv('GMAIL_RECIPIENT', 'jdiveley@diveley.net')
+RECIPIENT = os.getenv('GMAIL_RECIPIENT', 'jdiveley@diveley.net, tami@brave-vr.com')
 SENDER    = os.getenv('GMAIL_SENDER', 'jdiveley@diveley.net')
 
 # Brand colors for HTML email
